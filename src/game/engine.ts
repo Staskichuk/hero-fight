@@ -289,7 +289,7 @@ export class FightEngine {
 
     this.phase = 'intro';
     this.introT = 2.2;
-    this.introText = 'РАУНД 1 — В БОЙ!';
+    this.introText = 'RUNDE 1 — KJØR!';
     audio.introWhoosh();
     if (this.boss.roarCue === 'wither') audio.witherRoar();
     else audio.tripodSiren();
@@ -299,6 +299,26 @@ export class FightEngine {
   backToSelect(): void {
     this.phase = 'select';
     this.boss = null;
+    this.input = {
+      left: false,
+      right: false,
+      jump: false,
+      punch: false,
+      block: false,
+      super: false,
+    };
+    this.punching = false;
+    this.supering = false;
+    this.blocking = false;
+    this.pullActive = false;
+    this.beamActive = false;
+    this.windup = 0;
+    this.activeAtk = 0;
+    this.currentAtkIdx = -1;
+    this.telegraph = 0;
+    this.hitStop = 0;
+    this.projectiles = [];
+    this.beams = [];
     this.notify();
   }
 
@@ -874,7 +894,7 @@ export class FightEngine {
     if (this.phase !== 'fight') return;
     if (this.bHp <= 0) {
       this.phase = 'victory';
-      this.resultText = 'ПОБЕДА!';
+      this.resultText = 'SEIER!';
       this.resultT = 0;
       spawnConfetti(this.particles, WORLD_W);
       spawnBurst(this.particles, this.bx, this.by - 40, 50, '#ffe066', 'spark', 500);
@@ -890,7 +910,7 @@ export class FightEngine {
         return;
       }
       this.phase = 'defeat';
-      this.resultText = 'ПОПРОБУЙ ЕЩЁ РАЗ!';
+      this.resultText = 'PRØV IGJEN!';
       this.resultT = 0;
       audio.defeat();
       this.notify();

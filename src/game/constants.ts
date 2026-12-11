@@ -22,8 +22,8 @@ export const HERO_ASSET_CANDIDATES = [
 ] as const;
 
 export const FLOAT_LABELS = {
-  punch: ['БУМ!', 'БАХ!', 'УДАР!'],
-  super: ['СУПЕР!', 'МЕГА УДАР!', 'ВАУ!'],
-  block: ['БЛОК!', 'ОТБОЙ!', 'ЩИТ!'],
-  crit: ['КРИТ!', 'МОЩНО!'],
+  punch: ['BANG!', 'BOOM!', 'SLAG!'],
+  super: ['SUPER!', 'MEGA SLAG!', 'WOW!'],
+  block: ['BLOKK!', 'STOPP!', 'SKJOLD!'],
+  crit: ['Kritisk!', 'STERK!'],
 } as const;

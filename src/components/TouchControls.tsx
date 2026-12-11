@@ -49,7 +49,7 @@ export function TouchControls({ superReady, onChange }: Props) {
               {...bind('left')}
             >
               <span>◀</span>
-              ВЛЕВО
+              VENSTRE
             </button>
             <button
               type="button"
@@ -57,7 +57,7 @@ export function TouchControls({ superReady, onChange }: Props) {
               {...bind('right')}
             >
               <span>▶</span>
-              ВПРАВО
+              HØYRE
             </button>
           </div>
           <button
@@ -66,7 +66,7 @@ export function TouchControls({ superReady, onChange }: Props) {
             {...bind('jump')}
           >
             <span>▲</span>
-            ПРЫЖОК
+            HOPP
           </button>
         </div>
       </div>
@@ -78,7 +78,7 @@ export function TouchControls({ superReady, onChange }: Props) {
           {...bind('punch')}
         >
           <span>✊</span>
-          УДАР
+          SLÅ
         </button>
         <button
           type="button"
@@ -86,7 +86,7 @@ export function TouchControls({ superReady, onChange }: Props) {
           {...bind('block')}
         >
           <span>🛡</span>
-          ЩИТ
+          SKJOLD
         </button>
         <button
           type="button"
@@ -94,7 +94,7 @@ export function TouchControls({ superReady, onChange }: Props) {
           {...bind('super')}
         >
           <span>💥</span>
-          СУПЕР
+          SUPER
         </button>
       </div>
     </div>

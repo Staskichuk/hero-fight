@@ -177,7 +177,18 @@ export default function App() {
       )}
 
       {(inFightUi || showResult) && (
-        <HUD hud={hud} portraitUrl={portraitUrl} onToggleMute={onToggleMute} />
+        <HUD
+          hud={hud}
+          portraitUrl={portraitUrl}
+          onToggleMute={onToggleMute}
+          showExit={inFightUi}
+          onExit={() => {
+            unlock();
+            audio.uiClick();
+            engine.backToSelect();
+            refreshHud();
+          }}
+        />
       )}
 
       {inFightUi && (
@@ -206,14 +217,13 @@ export default function App() {
         />
       )}
 
-      {/* Always-available mute on select */}
       {hud.phase === 'select' && (
         <button
           type="button"
           className="sound-btn"
           style={{ position: 'absolute', top: 12, right: 12, zIndex: 30 }}
           onClick={onToggleMute}
-          aria-label={hud.muted ? 'Включить звук' : 'Выключить звук'}
+          aria-label={hud.muted ? 'Skru på lyd' : 'Skru av lyd'}
         >
           {hud.muted ? '🔇' : '🔊'}
         </button>

@@ -9,16 +9,16 @@ interface Props {
 export function BossSelect({ portraitUrl, onSelect }: Props) {
   return (
     <div className="select-screen">
-      <h1 className="select-title">СУПЕРГЕРОЙСКИЙ БОЙ!</h1>
-      <p className="select-sub">Выбери противника и вступай в бой</p>
+      <h1 className="select-title">SUPERHELT-KAMP!</h1>
+      <p className="select-sub">Velg en motstander og start kampen</p>
 
       <div className="select-row">
         <div className="hero-card">
           <div className="hero-medallion">
-            {portraitUrl ? <img src={portraitUrl} alt="Герой" /> : null}
+            {portraitUrl ? <img src={portraitUrl} alt="Superhelt" /> : null}
           </div>
-          <h2>СУПЕРГЕРОЙ</h2>
-          <p>Готов к бою!</p>
+          <h2>SUPERHELT</h2>
+          <p>Klar til kamp!</p>
         </div>
 
         <div className="vs-badge">VS</div>
@@ -49,7 +49,7 @@ export function BossSelect({ portraitUrl, onSelect }: Props) {
               </div>
               <h3>{boss.nameRu}</h3>
               <p className="sub">{boss.subtitle}</p>
-              <span className="tap">НАЖМИ!</span>
+              <span className="tap">TRYKK!</span>
             </button>
           ))}
         </div>

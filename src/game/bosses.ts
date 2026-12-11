@@ -7,8 +7,8 @@ export const BOSSES: BossConfig[] = [
   {
     id: 'wither',
     name: 'Wither Storm',
-    nameRu: 'Визер-Шторм',
-    subtitle: 'Трёхглавый пиксельный кошмар',
+    nameRu: 'Wither-Storm',
+    subtitle: 'Trehodet monster med lilla kraft',
     maxHp: 920,
     color: '#2a1038',
     accent: '#b44dff',
@@ -49,8 +49,8 @@ export const BOSSES: BossConfig[] = [
   {
     id: 'tripod',
     name: 'Tripod',
-    nameRu: 'Треножник',
-    subtitle: 'Железный завоеватель из Войны миров',
+    nameRu: 'Tripod',
+    subtitle: 'Stor metallmaskin fra Klodenes kamp',
     maxHp: 1000,
     color: '#1a1f24',
     accent: '#ff3b2f',

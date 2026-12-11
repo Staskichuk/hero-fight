@@ -11,10 +11,10 @@ export function ResultScreen({ victory, text, onAgain, onOther }: Props) {
       <h2 className={`result-title ${victory ? 'win' : 'lose'}`}>{text}</h2>
       <div className="result-actions">
         <button type="button" className="result-btn again" onClick={onAgain}>
-          ЕЩЁ РАЗ
+          SPILL IGJEN
         </button>
         <button type="button" className="result-btn other" onClick={onOther}>
-          ДРУГОЙ БОСС
+          NY MOTSTANDER
         </button>
       </div>
     </div>
