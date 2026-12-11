@@ -928,6 +928,7 @@ export class FightEngine {
         beamActive: this.beamActive,
         beamTargetX: this.hx,
         beamTargetY: this.hy - 40,
+        moveSpeed: Math.abs(this.bvx),
       };
       drawBoss(ctx, bossDraw, this.time);
     }
